@@ -1,6 +1,7 @@
 # The Test is Green, But the DB is Empty: Testing AI Agents on AWS
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/aliasadullahshah/agentic-qa-aws-lab/blob/main/fintechbulletins_agent_qa_lab.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/aliasadullahshah/agentic-qa-aws-lab/blob/main/agent_qa_lab.ipynb)
+
 
 Companion hands-on lab for the AWS Builder Center article:  
 **[The Test is Green, But the DB is Empty: Testing AI Agents on AWS](https://builder.aws.com/content/3Mz3QX49XATkTwVneOstrSC3z00/the-test-is-green-but-the-db-is-empty-testing-ai-agents-on-aws)**
